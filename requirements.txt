@@ -1,0 +1,5 @@
+pgmpy
+rdflib
+networkx
+matplotlib
+pytest
